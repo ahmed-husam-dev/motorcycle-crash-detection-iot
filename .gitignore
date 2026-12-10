@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.gradle/
+build/
+.idea/
+*.iml
+local.properties
+google-services.json
+.cxx/
+firmware/secrets.py
